@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | Scoops</title>
+  <meta name="description" content="Shop Scoops ice cream: tubs, cones, sundaes and bars." />
+  <link rel="icon" href="/img/p-cone-pink.webp" />
+</head>
+<body class="page-shop">
+  <div id="nav"></div>
+
+  <main>
+    <section class="banner">
+      <div class="banner__media"><img src="/img/shop-hero.webp" alt="" fetchpriority="high" /></div>
+      <nav class="crumbs crumbs--light" aria-label="Breadcrumb"><a href="index.html">Home</a><i></i><span>Products</span></nav>
+      <h1 class="banner__title display" data-split>Shop right away!</h1>
+    </section>
+
+    <section class="shop">
+      <div class="shop__bar">
+        <p class="shop__count" data-count></p>
+        <label class="shop__sort">Sort by:
+          <select data-sort>
+            <option value="new">New Arrivals</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="az">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+
+      <aside class="filters" aria-label="Filters">
+        <h2 class="filters__h display">Prices</h2>
+        <div class="range" data-range>
+          <div class="range__labels"><span>Range</span><output data-range-out></output></div>
+          <div class="range__track"><i class="range__fill"></i>
+            <input type="range" min="0" max="50" step="1" value="0" aria-label="Minimum price" data-min />
+            <input type="range" min="0" max="50" step="1" value="50" aria-label="Maximum price" data-max />
+          </div>
+        </div>
+
+        <h2 class="filters__h display">Flavours</h2>
+        <ul class="checks" data-filter="flavour">
+          <li><label><input type="checkbox" value="Vanilla" /><i></i>Vanilla</label></li>
+          <li><label><input type="checkbox" value="Chocolate" /><i></i>Chocolate</label></li>
+          <li><label><input type="checkbox" value="Strawberry" /><i></i>Strawberry</label></li>
+          <li><label><input type="checkbox" value="Blueberry" /><i></i>Blueberry</label></li>
+        </ul>
+
+        <h2 class="filters__h display">Category</h2>
+        <ul class="checks" data-filter="cat">
+          <li><label><input type="checkbox" value="Scoops" /><i></i>Scoops</label></li>
+          <li><label><input type="checkbox" value="Sundaes" /><i></i>Sundaes</label></li>
+          <li><label><input type="checkbox" value="Bars" /><i></i>Bars</label></li>
+          <li><label><input type="checkbox" value="Cones" /><i></i>Cones</label></li>
+        </ul>
+
+        <div class="promo">
+          <img src="/img/promo.webp" alt="" loading="lazy" />
+          <p class="promo__title display">Customise your<br />scoop today!</p>
+          <button class="pill pill--cream pill--sm promo__btn" type="button" data-builder><span>Start customizing!</span></button>
+        </div>
+      </aside>
+
+      <div class="cards cards--two" data-cards="shop"></div>
+      <p class="shop__empty display" data-empty hidden>No scoops match. <button type="button" data-clear>Clear filters</button></p>
+
+      <nav class="pager" aria-label="Pages">
+        <button type="button" aria-label="Previous page" disabled><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button>
+        <button type="button" aria-current="page">1</button>
+        <button type="button">2</button>
+        <span>…</span>
+        <button type="button">12</button>
+        <button type="button" aria-label="Next page" class="pager__next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg></button>
+      </nav>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <script type="module" src="/src/shop.js"></script>
+</body>
+</html>
