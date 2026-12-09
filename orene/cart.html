@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="preboot">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Bag — ORÉNE</title>
+  <style>.preboot body{visibility:hidden}</style>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="cart">
+<main class="cart">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb" data-reveal="12"><a class="u-link" href="index.html">Home</a><span data-icon="chev"></span><b>Shopping Cart</b></nav>
+    <h1><span class="split-inline" data-split="chars" data-split-now data-delay="0.1">Shopping bag</span> <span class="bag-count"><span class="bag-count__in">(<span data-bag-count>2</span>)</span></span></h1>
+    <div class="cart__grid" data-cart-grid>
+      <div class="cart__list" data-cart-list></div>
+      <aside class="summary" data-reveal>
+        <h2>Order summary</h2>
+        <div class="sum-row"><span>Subtotal</span><b data-subtotal></b></div>
+        <div class="sum-row" data-discount-row hidden><span>Promo (<span data-promo-code></span>)</span><b class="bronze" data-discount></b></div>
+        <div class="sum-row"><span>Shipping</span><b class="bronze">Free Express</b></div>
+        <div class="sum-row"><span>Estimated Tax</span><b data-tax></b></div>
+        <hr>
+        <h2 style="margin-bottom:0">Promo code</h2>
+        <form class="promo" data-promo novalidate>
+          <label class="sr-only" for="promo">Promo code</label>
+          <input id="promo" placeholder="Enter code..." autocomplete="off">
+          <button class="btn btn--black" type="submit"><span class="btn__label">Apply</span></button>
+        </form>
+        <p class="promo__msg" data-promo-msg>Try ORENE10 for 10% off.</p>
+        <hr>
+        <div class="grand"><span>Grand total</span><b data-total></b></div>
+        <a class="btn btn--solid btn--block" href="checkout.html" data-checkout style="height:56px;font-size:18px"><span class="btn__label">Secure checkout</span></a>
+      </aside>
+    </div>
+  </div>
+</main>
+<div data-footer></div>
+</body>
+</html>
