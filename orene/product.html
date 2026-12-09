@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" class="preboot">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timepiece — ORÉNE</title>
+  <meta name="description" content="A statement of precision and modern elegance.">
+  <style>.preboot body{visibility:hidden}</style>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="product">
+<main style="padding-top: var(--nav-h)">
+  <div data-pdp-slot></div>
+
+  <section class="details">
+    <div class="wrap">
+      <div class="details__inner">
+        <span class="eyebrow" data-reveal="16">The details</span>
+        <h2 data-split="chars">Precision in every detail</h2>
+        <p class="details__intro" data-reveal>Every element of the <span data-name></span> has been considered for proportion, comfort, and enduring performance.</p>
+        <dl class="spec" data-spec></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews">
+    <div class="wrap">
+      <div class="reviews__inner">
+        <h2 data-split="words">Worn. Loved. Remembered.</h2>
+        <div class="reviews__score" data-reveal="16"><span data-avg-stars></span><strong><span data-count="4.9">4.9</span> / 5</strong><span>Based on <span data-review-count>47</span> reviews</span></div>
+        <button class="btn btn--outline-bronze" data-review-open data-reveal="16"><span class="btn__label">Write a Review</span></button>
+        <div data-review-list></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="wrap">
+      <div class="trust__grid" data-stagger>
+        <div class="trust__item"><h3>Complimentary delivery</h3><p>Express shipping on every order.</p></div>
+        <div class="trust__item"><h3>30-day returns</h3><p>Simple and considered returns.</p></div>
+        <div class="trust__item"><h3>2-year warranty</h3><p>International protection included.</p></div>
+        <div class="trust__item"><h3>Secure checkout</h3><p>Protected payment processing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section more" style="padding-top:40px">
+    <div class="wrap">
+      <h2 data-split="chars">Explore more</h2>
+      <div class="grid-3" data-grid="more" data-stagger></div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" data-modal aria-hidden="true" role="dialog" aria-labelledby="rv-title">
+  <div class="modal__bg" data-modal-close></div>
+  <form class="modal__panel" data-review-form novalidate>
+    <button type="button" class="modal__close" data-modal-close aria-label="Close" data-icon="close"></button>
+    <h3 id="rv-title">Write a review</h3>
+    <div class="rate" data-rate role="radiogroup" aria-label="Rating"></div>
+    <div class="co-rows">
+      <div class="field"><label for="rv-name">Your name</label><input id="rv-name" name="name" placeholder="E.g., Amelia R." required></div>
+      <div class="field"><label for="rv-title-in">Headline</label><input id="rv-title-in" name="title" placeholder="Sum it up in a line" required></div>
+      <div class="field"><label for="rv-body">Review</label><textarea id="rv-body" name="body" placeholder="How does it wear?" required></textarea></div>
+      <button class="btn btn--solid btn--block" type="submit"><span class="btn__label">Post review</span></button>
+    </div>
+  </form>
+</div>
+<div data-footer></div>
+</body>
+</html>
