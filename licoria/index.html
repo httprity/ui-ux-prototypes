@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Licoria Tacos — Tacos good, mood good</title>
+  <meta name="description" content="Fresh tortillas, bold fillings, messy hands. Exactly how tacos should be.">
+  <link rel="preload" as="image" href="/img/hero.webp">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__badge"><svg viewBox="0 0 100 100"><defs><path id="ring" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0"/></defs><text><textPath href="#ring" data-cursor-text>· grab a bite · grab a bite </textPath></text></svg><b data-cursor-emoji>🌮</b></span></div>
+
+  <header class="nav">
+    <a class="nav__link" href="#top" data-wave>Home</a>
+    <a class="nav__link nav__link--about" href="#shop" data-wave>About</a>
+    <a class="nav__logo" href="#top" aria-label="Licoria Tacos home"><img src="/img/logo.png" width="374" height="353" alt="Licoria Tacos"></a>
+    <a class="nav__link nav__link--menu" href="#menu" data-wave>Menu</a>
+    <a class="btn btn--green nav__cta" href="#visit"><span class="btn__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fork"/></svg></span><span class="btn__label" data-roll>Reserve your seat</span></a>
+    <button class="nav__burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    <span class="nav__rule" aria-hidden="true"></span>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <h1 class="sr-only">Tacos good, mood good</h1>
+      <p class="hero__title hero__title--a display" aria-hidden="true" data-jelly>Tacos good</p>
+      <p class="hero__copy" data-rise>Fresh tortillas, bold fillings, messy hands. Exactly how tacos should be.</p>
+      <a class="btn btn--green hero__cta" href="#menu" data-rise><span class="btn__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fork"/></svg></span><span class="btn__label" data-roll>View menu</span></a>
+      <div class="hero__media" data-cursor="¡Qué rico! · ¡Qué rico! " data-emoji="🤤">
+        <div class="hero__img"><picture><source media="(max-width: 760px)" srcset="/img/hero-mobile.webp" width="1140" height="1264"><img src="/img/hero.webp" width="2717" height="1620" alt="Friends reaching across a table full of tacos, salsa, chips and drinks" fetchpriority="high"></picture></div>
+        <div class="hero__tab"><p class="hero__title hero__title--b display" aria-hidden="true" data-jelly>Mood good</p></div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="sellers" id="menu">
+      <div class="sellers__sun" aria-hidden="true"></div>
+      <div class="sellers__head">
+        <h2 class="display" data-jelly><span>Meet the</span><br><span>Best sellers</span></h2>
+        <span class="sticker sticker--yum" data-wiggle>Yummm</span>
+      </div>
+      <ul class="dishes">
+        <li class="dish" data-tilt data-cursor="add to order · add to order · " data-emoji="➕"><div class="dish__img"><img src="/img/dish1.webp" width="789" height="817" alt="Birria tacos with a cup of consommé" loading="lazy"></div><p class="dish__row"><span>Birria tacos</span><span class="dish__price">$23 USD</span></p><span class="dish__stamp" aria-hidden="true">¡Pick me!</span></li>
+        <li class="dish" data-tilt data-cursor="add to order · add to order · " data-emoji="➕"><div class="dish__img"><img src="/img/dish2.webp" width="790" height="817" alt="Three tostadas ceviche tacos with pickled onion" loading="lazy"></div><p class="dish__row"><span>Tostadas ceviche</span><span class="dish__price">$15 USD</span></p><span class="dish__stamp" aria-hidden="true">¡Crunchy!</span></li>
+        <li class="dish" data-tilt data-cursor="add to order · add to order · " data-emoji="➕"><div class="dish__img"><img src="/img/dish3.webp" width="790" height="817" alt="Loaded nachos with guacamole, jalapeños and sour cream" loading="lazy"></div><p class="dish__row"><span>Tostadas ceviche</span><span class="dish__price">$15 USD</span></p><span class="dish__stamp" aria-hidden="true">¡Share it!</span></li>
+        <li class="dish" data-tilt data-cursor="add to order · add to order · " data-emoji="➕"><div class="dish__img"><img src="/img/dish4.webp" width="789" height="817" alt="Three carne asada tacos with onion and cilantro" loading="lazy"></div><p class="dish__row"><span>Tostadas ceviche</span><span class="dish__price">$15 USD</span></p><span class="dish__stamp" aria-hidden="true">¡Olé!</span></li>
+        <li class="dish" data-tilt data-cursor="add to order · add to order · " data-emoji="➕"><div class="dish__img"><img src="/img/dish5.webp" width="790" height="817" alt="Three tostadas ceviche tacos with pickled onion" loading="lazy"></div><p class="dish__row"><span>Tostadas ceviche</span><span class="dish__price">$15 USD</span></p><span class="dish__stamp" aria-hidden="true">¡Yes please!</span></li>
+        <li class="dish" data-tilt data-cursor="add to order · add to order · " data-emoji="➕"><div class="dish__img"><img src="/img/dish6.webp" width="790" height="817" alt="Three carne asada tacos with onion and cilantro" loading="lazy"></div><p class="dish__row"><span>Tostadas ceviche</span><span class="dish__price">$15 USD</span></p><span class="dish__stamp" aria-hidden="true">¡Mmm!</span></li>
+      </ul>
+      <a class="btn btn--dark sellers__cta" href="#menu"><span class="btn__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fork"/></svg></span><span class="btn__label" data-roll>Explore more</span></a>
+    </section>
+
+    <!-- OUR KIND OF TACOS SHOP -->
+    <section class="shop" id="shop">
+      <div class="polaroids">
+        <figure class="polaroid polaroid--1" style="--r:-4.5deg"><div class="polaroid__img"><img src="/img/pol1.webp" width="780" height="784" alt="A hand squeezing lime over sweet potato and chickpea tacos" loading="lazy"></div><figcaption>lime o'clock</figcaption></figure>
+        <figure class="polaroid polaroid--2" style="--r:10.6deg"><div class="polaroid__img"><img src="/img/pol2.webp" width="448" height="774" alt="A crispy fish taco with crema and pickled onion" loading="lazy"></div><figcaption>crispy bois</figcaption></figure>
+        <figure class="polaroid polaroid--3" style="--r:-6deg"><div class="polaroid__img"><img src="/img/pol3.webp" width="784" height="800" alt="A Tiki Taco can beside tacos and salsas on a red tiled table" loading="lazy"></div><figcaption>tiki time</figcaption></figure>
+        <figure class="polaroid polaroid--4" style="--r:17.5deg"><div class="polaroid__img"><img src="/img/pol4.webp" width="784" height="788" alt="A woman with purple nails biting into a hard-shell taco" loading="lazy"></div><figcaption>first bite</figcaption></figure>
+      </div>
+      <div class="shop__body">
+        <h2 class="display shop__title" data-jelly><span>Our kind of</span><br><span>tacos shop!</span></h2>
+        <div class="shop__side">
+          <p>Everything is made to be shared, passed around the table, eaten with your hands, and probably followed by one more taco.</p>
+          <a class="btn btn--orange" href="#menu"><span class="btn__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#fork"/></svg></span><span class="btn__label" data-roll>View menu</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="shout" aria-label="Flavours! Food! Mexican! Yum!">
+      <div class="shout__track" aria-hidden="true">
+        <div class="shout__set"><span>Flavours!</span><span>Food!</span><span>Mexican!</span><span>Yum!</span></div>
+        <div class="shout__set"><span>Flavours!</span><span>Food!</span><span>Mexican!</span><span>Yum!</span></div>
+        <div class="shout__set"><span>Flavours!</span><span>Food!</span><span>Mexican!</span><span>Yum!</span></div>
+      </div>
+    </section>
+
+    <!-- DRINKS -->
+    <section class="drinks" aria-label="Drinks" aria-roledescription="carousel">
+      <ul class="drinks__row">
+        <li class="drink drink--1" style="--c:#FF6B5B">
+          <div class="drink__stage">
+            <svg class="drink__star" viewBox="-100 -100 200 200" aria-hidden="true"><path fill="currentColor" d="M-7.8 -88.6Q0.0 -98.0 7.8 -88.6L15.1 -79.8Q22.9 -70.4 34.7 -73.4L45.8 -76.3Q57.6 -79.3 58.4 -67.1L59.1 -55.7Q59.9 -43.5 71.2 -39.0L81.9 -34.8Q93.2 -30.3 86.7 -20.0L80.5 -10.3Q74.0 0.0 80.5 10.3L86.7 20.0Q93.2 30.3 81.9 34.8L71.2 39.0Q59.9 43.5 59.1 55.7L58.4 67.1Q57.6 79.3 45.8 76.3L34.7 73.4Q22.9 70.4 15.1 79.8L7.8 88.6Q0.0 98.0 -7.8 88.6L-15.1 79.8Q-22.9 70.4 -34.7 73.4L-45.8 76.3Q-57.6 79.3 -58.4 67.1L-59.1 55.7Q-59.9 43.5 -71.2 39.0L-81.9 34.8Q-93.2 30.3 -86.7 20.0L-80.5 10.3Q-74.0 0.0 -80.5 -10.3L-86.7 -20.0Q-93.2 -30.3 -81.9 -34.8L-71.2 -39.0Q-59.9 -43.5 -59.1 -55.7L-58.4 -67.1Q-57.6 -79.3 -45.8 -76.3L-34.7 -73.4Q-22.9 -70.4 -15.1 -79.8Z"/></svg>
+            <img class="drink__person" src="/img/person1.webp" width="820" height="920" alt="Woman sipping agua de sandía" loading="lazy">
+            <span class="drink__pop" aria-hidden="true">sip sip!</span>
+          </div>
+          <div class="drink__tag"><img src="/img/thumb.webp" width="188" height="208" alt="" loading="lazy"><p><b>Agua de sandía</b><span>$4.00</span></p></div>
+        </li>
+        <li class="drink drink--2" style="--c:#30B8AC">
+          <div class="drink__stage">
+            <svg class="drink__star" viewBox="-100 -100 200 200" aria-hidden="true"><path fill="currentColor" d="M-7.8 -88.6Q0.0 -98.0 7.8 -88.6L15.1 -79.8Q22.9 -70.4 34.7 -73.4L45.8 -76.3Q57.6 -79.3 58.4 -67.1L59.1 -55.7Q59.9 -43.5 71.2 -39.0L81.9 -34.8Q93.2 -30.3 86.7 -20.0L80.5 -10.3Q74.0 0.0 80.5 10.3L86.7 20.0Q93.2 30.3 81.9 34.8L71.2 39.0Q59.9 43.5 59.1 55.7L58.4 67.1Q57.6 79.3 45.8 76.3L34.7 73.4Q22.9 70.4 15.1 79.8L7.8 88.6Q0.0 98.0 -7.8 88.6L-15.1 79.8Q-22.9 70.4 -34.7 73.4L-45.8 76.3Q-57.6 79.3 -58.4 67.1L-59.1 55.7Q-59.9 43.5 -71.2 39.0L-81.9 34.8Q-93.2 30.3 -86.7 20.0L-80.5 10.3Q-74.0 0.0 -80.5 -10.3L-86.7 -20.0Q-93.2 -30.3 -81.9 -34.8L-71.2 -39.0Q-59.9 -43.5 -59.1 -55.7L-58.4 -67.1Q-57.6 -79.3 -45.8 -76.3L-34.7 -73.4Q-22.9 -70.4 -15.1 -79.8Z"/></svg>
+            <img class="drink__person" src="/img/person2.webp" width="1100" height="920" alt="Woman drinking agua de sandía through a straw" loading="lazy">
+            <span class="drink__pop" aria-hidden="true">refresh!</span>
+          </div>
+          <div class="drink__tag"><img src="/img/thumb.webp" width="188" height="208" alt="" loading="lazy"><p><b>Agua de sandía</b><span>$4.00</span></p></div>
+        </li>
+        <li class="drink drink--3" style="--c:#FDA53B">
+          <div class="drink__stage">
+            <svg class="drink__star" viewBox="-100 -100 200 200" aria-hidden="true"><path fill="currentColor" d="M-7.8 -88.6Q0.0 -98.0 7.8 -88.6L15.1 -79.8Q22.9 -70.4 34.7 -73.4L45.8 -76.3Q57.6 -79.3 58.4 -67.1L59.1 -55.7Q59.9 -43.5 71.2 -39.0L81.9 -34.8Q93.2 -30.3 86.7 -20.0L80.5 -10.3Q74.0 0.0 80.5 10.3L86.7 20.0Q93.2 30.3 81.9 34.8L71.2 39.0Q59.9 43.5 59.1 55.7L58.4 67.1Q57.6 79.3 45.8 76.3L34.7 73.4Q22.9 70.4 15.1 79.8L7.8 88.6Q0.0 98.0 -7.8 88.6L-15.1 79.8Q-22.9 70.4 -34.7 73.4L-45.8 76.3Q-57.6 79.3 -58.4 67.1L-59.1 55.7Q-59.9 43.5 -71.2 39.0L-81.9 34.8Q-93.2 30.3 -86.7 20.0L-80.5 10.3Q-74.0 0.0 -80.5 -10.3L-86.7 -20.0Q-93.2 -30.3 -81.9 -34.8L-71.2 -39.0Q-59.9 -43.5 -59.1 -55.7L-58.4 -67.1Q-57.6 -79.3 -45.8 -76.3L-34.7 -73.4Q-22.9 -70.4 -15.1 -79.8Z"/></svg>
+            <img class="drink__person" src="/img/person3.webp" width="840" height="920" alt="Man holding a glass of horchata" loading="lazy">
+            <span class="drink__pop" aria-hidden="true">salud!</span>
+          </div>
+          <div class="drink__tag"><img src="/img/thumb.webp" width="188" height="208" alt="" loading="lazy"><p><b>Agua de sandía</b><span>$4.00</span></p></div>
+        </li>
+      </ul>
+      <div class="drinks__nav">
+        <button class="arrow arrow--prev" type="button" aria-label="Previous drink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="arrow arrow--next" type="button" aria-label="Next drink"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </section>
+
+    <!-- ARCH -->
+    <section class="arch" id="visit">
+      <div class="arch__frame" data-cursor="see you soon · see you soon · " data-emoji="👋"><img src="/img/crowd.webp" width="2880" height="1700" alt="Friends laughing and eating tacos in a busy, red-tiled taqueria" loading="lazy"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__cols">
+      <div><h3 class="display">Opening hours</h3><p>Mon–Thu: 11 AM – 10 PM<br>Fri–Sat: 11 AM – 11 PM</p></div>
+      <div><h3 class="display">Contact</h3><p><a href="tel:+1234567890" class="footer__plain">+1 234 567 890</a><br><a href="mailto:hello@tacoloco.com" class="footer__mail">hello@tacoloco.com</a></p></div>
+      <ul class="footer__links"><li><a href="#top" data-wave>Home</a></li><li><a href="#shop" data-wave>About</a></li><li><a href="#menu" data-wave>Menu</a></li></ul>
+      <ul class="footer__links"><li><a href="#" data-wave>Instagram</a></li><li><a href="#" data-wave>Facebook</a></li><li><a href="#" data-wave>Pinterest</a></li></ul>
+    </div>
+    <p class="footer__word display" aria-hidden="true" data-keys>Licoria</p>
+    <img class="footer__mascot" src="/img/mascot.png" width="366" height="300" alt="Let's taco 'bout it! — a dancing taco" loading="lazy">
+    <div class="footer__bar"><p>© 2026 Taco Loco. All rights reserved.</p><p><a href="#">Privacy Policy</a> · <a href="#">Terms &amp; Conditions</a></p></div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="fork" viewBox="0 0 24 24"><path fill="currentColor" d="M5 2.2c.5 0 .8.3.8.8v5.3h1V3c0-.5.3-.8.8-.8s.8.3.8.8v5.3h1V3c0-.5.3-.8.8-.8s.8.3.8.8v6.4c0 1.6-1 2.9-2.4 3.3v8.2c0 .7-.5 1.2-1.2 1.2S6.2 21.6 6.2 21v-8.2C4.9 12.3 4 11 4 9.4V3c0-.5.4-.8 1-.8Zm11.6 0c2 0 3.4 2.8 3.4 6.2 0 2.3-.9 3.8-2.2 4.4V21c0 .7-.5 1.2-1.2 1.2s-1.2-.5-1.2-1.2v-8.2c-1.3-.6-2.2-2.1-2.2-4.4 0-3.4 1.4-6.2 3.4-6.2Z"/></symbol>
+  </svg>
+</body>
+</html>
