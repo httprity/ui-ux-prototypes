@@ -1,29 +1,58 @@
-# UI/UX Prototypes
+<div align="center">
 
-A collection of animated landing pages and website prototypes. Each site lives in its own folder and is a self-contained Vite project with its own dependencies, so each one can be deployed separately.
+# ui/ux prototypes
 
-| Folder | Site | What it is |
-| --- | --- | --- |
-| [`orene/`](orene) | ORÉNE | Luxury watch store: home, collection, product, cart, checkout and more |
-| [`licoria/`](licoria) | Licoria | Funky taco restaurant landing page with a drinks carousel |
-| [`vantyx/`](vantyx) | Vantyx | Awwwards-style creative agency page with stacked service cards |
-| [`roofco/`](roofco) | Roof & Co. | Hand-drawn, paper-feel roofing contractor landing page |
+*a little gallery of websites that move*
 
-Built with Vite, GSAP (ScrollTrigger, SplitText) and Lenis smooth scroll.
+Four brands, four moods, one rule: every page should feel like something
+when you scroll it.
 
-## Run a site locally
+</div>
 
-```bash
-cd roofco        # or orene, licoria, vantyx
-npm install
-npm run dev
-```
+---
 
-## Deploy on Vercel (one project per site)
+### ORÉNE &nbsp;·&nbsp; *where time becomes art*
 
-1. In Vercel, choose **Add New → Project** and import this repository.
-2. Set **Root Directory** to the site's folder, for example `roofco`.
-3. Leave the framework preset on **Vite** (build command `npm run build`, output `dist`).
-4. Deploy. Repeat for each folder you want online.
+A quiet luxury watch house. Soft light, slow reveals and a lot of room to
+breathe, from the first watch on the home page all the way to checkout.
 
-Each project gets its own URL. Under **Settings → Git** you can turn on skipping deployments when nothing changed in that project's root directory, so editing one site doesn't rebuild the others.
+**[Visit ORÉNE →](https://orene-watch-store.vercel.app)**
+
+---
+
+### Licoria &nbsp;·&nbsp; *tacos good, mood good*
+
+The loud one. Chunky type, food that jumps off the page, polaroid reviews
+and a drinks shelf you can flick through. Built to make you hungry.
+
+**[Visit Licoria →](https://licoria-tacos-shop.vercel.app)**
+
+---
+
+### Vantyx &nbsp;·&nbsp; *a creative agency, after dark*
+
+Big, tall letters and a strip of work that keeps drifting past. Colour
+moves slowly in the background, and the services stack up like cards on a
+desk as you scroll.
+
+**[Visit Vantyx →](https://vantyx-creative-agency.vercel.app)**
+
+---
+
+### Roof & Co. &nbsp;·&nbsp; *drawn by hand*
+
+A roofing company on a sheet of paper. Wobbly pencil lines, handwritten
+notes, a pencil for a cursor, little doodles wherever you click, and a circle
+that sketches itself around the buttons when you hover.
+
+**[Visit Roof & Co. →](https://roofco-roofing-service-website.vercel.app)**
+
+---
+
+<div align="center">
+
+*made with care, motion and a lot of scrolling*
+
+</div>
+
+<sub>Each site lives in its own folder. To open one on your machine: `cd` into it, then `npm install` and `npm run dev`.</sub>
