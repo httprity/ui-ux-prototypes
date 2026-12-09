@@ -4,7 +4,7 @@
 
 *a little gallery of websites that move*
 
-Four brands, four moods, one rule: every page should feel like something
+Five brands, five moods, one rule: every page should feel like something
 when you scroll it.
 
 </div>
@@ -46,6 +46,16 @@ notes, a pencil for a cursor, little doodles wherever you click, and a circle
 that sketches itself around the buttons when you hover.
 
 **[Visit Roof & Co. →](https://roofco-roofing-service-website.vercel.app)**
+
+---
+
+### Scoops &nbsp;·&nbsp; *every scoop brings a smile*
+
+The sweet one. Headings plop down like scoops landing on a cone, red drips
+melt as you scroll, and product cards tumble onto the counter. Build your own
+cone, stack it sky-high, knock a scoop off, then toss it into the cart.
+
+*Live link coming soon.*
 
 ---
 
