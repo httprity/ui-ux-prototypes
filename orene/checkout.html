@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="preboot">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — ORÉNE</title>
+  <style>.preboot body{visibility:hidden}</style>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="checkout">
+<main class="cart co">
+  <div class="wrap">
+    <div class="steps" data-reveal="12">
+      <a class="step is-done" href="cart.html"><i data-icon="check"></i>Bag</a>
+      <span class="steps__line" style="--p:1"></span>
+      <span class="step is-on"><i>2</i>Checkout details</span>
+      <span class="steps__line" data-step-line></span>
+      <span class="step"><i>3</i>Confirmation</span>
+    </div>
+
+    <!-- Prototype form: no data leaves the browser. Card details are never stored. -->
+    <form class="co-grid" data-checkout-form novalidate autocomplete="off">
+      <div>
+        <h2 data-split="chars" data-split-now data-delay="0.2">Shipping address</h2>
+        <div class="co-rows" data-stagger>
+          <div class="row-2">
+            <div class="field"><label for="f-first">First name</label><input id="f-first" name="first" placeholder="Sarah" required><span class="field__err"></span></div>
+            <div class="field"><label for="f-last">Last name</label><input id="f-last" name="last" placeholder="Jenkins" required><span class="field__err"></span></div>
+          </div>
+          <div class="field"><label for="f-a1">Address line 1</label><input id="f-a1" name="address" placeholder="842 Mercer Street" required><span class="field__err"></span></div>
+          <div class="field"><label for="f-a2">Address line 2 (optional)</label><input id="f-a2" name="address2" placeholder="Apt, Suite, Unit"></div>
+          <div class="row-city">
+            <div class="field"><label for="f-city">City</label><input id="f-city" name="city" placeholder="Seattle" required><span class="field__err"></span></div>
+            <div class="field"><label for="f-state">State</label><input id="f-state" name="state" placeholder="WA" maxlength="3" required><span class="field__err"></span></div>
+            <div class="field"><label for="f-zip">Zip / postal code</label><input id="f-zip" name="zip" placeholder="98101" inputmode="numeric" required><span class="field__err"></span></div>
+          </div>
+        </div>
+
+        <div class="co-pay-head" data-reveal>
+          <h2 data-split="chars">Payment method</h2>
+          <div class="brands" data-brands><span data-brand="visa">VISA</span><span data-brand="mc">MC</span><span data-brand="amex">AMEX</span></div>
+        </div>
+        <div class="co-rows" data-stagger>
+          <div class="field"><label for="f-card">Card number</label><div class="with-icon"><span data-icon="card"></span><input id="f-card" name="card" placeholder="•••• •••• •••• 4820" inputmode="numeric" maxlength="19" required></div><span class="field__err"></span></div>
+          <div class="row-2">
+            <div class="field"><label for="f-exp">Expiry date</label><input id="f-exp" name="exp" placeholder="12 / 27" inputmode="numeric" maxlength="7" required><span class="field__err"></span></div>
+            <div class="field"><label for="f-cvv">CVV</label><input id="f-cvv" name="cvv" type="password" placeholder="•••" inputmode="numeric" maxlength="4" required><span class="field__err"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="recap" data-reveal>
+        <h2>Items recap</h2>
+        <div data-recap></div>
+        <hr>
+        <div class="sum-row"><span>Subtotal</span><b data-subtotal></b></div>
+        <div class="sum-row" data-discount-row hidden><span>Promo</span><b class="bronze" data-discount></b></div>
+        <div class="sum-row"><span>Shipping</span><b class="bronze">Free</b></div>
+        <div class="sum-row"><span>Estimated Tax</span><b data-tax></b></div>
+        <hr>
+        <div class="grand" style="font-size:16px"><span>Grand total</span><b data-total></b></div>
+        <button class="btn btn--solid btn--block" type="submit" data-place style="height:50px"><span class="btn__label">Place order</span></button>
+        <p class="proto-note">Prototype checkout — nothing is charged or sent.</p>
+      </aside>
+    </form>
+  </div>
+</main>
+<div data-footer></div>
+</body>
+</html>
