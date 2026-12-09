@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roof &amp; Co. | Roofing contractor</title>
+  <meta name="description" content="We deliver dependable roofing work with clear pricing, quality materials, and workmanship you can count on." />
+  <link rel="icon" href="/img/logo.webp" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- paper + hand-drawn filters -->
+  <svg class="defs" aria-hidden="true" width="0" height="0">
+    <filter id="boil0"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="1" /><feDisplacementMap in="SourceGraphic" scale="4" /></filter>
+    <filter id="boil1"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" /><feDisplacementMap in="SourceGraphic" scale="4" /></filter>
+    <filter id="boil2"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="13" /><feDisplacementMap in="SourceGraphic" scale="4" /></filter>
+    <filter id="fibres" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9 0.04" numOctaves="2" seed="4" result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 -1.6 1.05" />
+    </filter>
+  </svg>
+  <div class="paper" aria-hidden="true"><svg width="100%" height="100%"><rect width="100%" height="100%" filter="url(#fibres)" /></svg></div>
+  <div class="pencil" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 28l3.5-9.5L22 4l6 6L13.5 24.5z" /><path class="pencil__tip" d="M4 28l3.5-9.5 6 6z" /></svg></div>
+
+  <!-- sticky mini bar (drops in after the header) -->
+  <header class="bar" aria-label="Quick navigation">
+    <a class="bar__logo" href="#top"><img src="/img/logo.webp" alt="Roof &amp; Co. home" /></a>
+    <nav class="bar__nav">
+      <a href="#services">Service</a><a href="#about">About</a><a href="#steps">Process</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--dark btn--xs" href="#contact"><span>Free estimate</span></a>
+  </header>
+
+  <main id="top">
+    <!-- HEADER -->
+    <section class="head grid-sec">
+      <div class="head__brand cell" data-edges="r">
+        <img class="head__logo" src="/img/logo.webp" alt="Roof &amp; Co. logo" data-draw />
+        <p class="tiny-caps">ROOFING CONTRACTOR</p>
+      </div>
+      <div class="head__info">
+        <div class="head__top cell" data-edges="b">
+          <p class="head__lede">We deliver dependable roofing work with clear pricing, quality materials, and workmanship you can count on.</p>
+          <div class="badge" aria-label="20+ years experience">
+            <svg class="badge__star" viewBox="0 0 200 200" aria-hidden="true"></svg>
+            <span class="badge__txt"><b>20+</b><i>Years<br />Experience</i></span>
+          </div>
+        </div>
+        <ul class="head__contact cell">
+          <li><a href="tel:+15551234567" class="contact"><span class="contact__ic" data-sketch="dot"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span class="contact__txt">(555) 123-4567</span></a></li>
+          <li><a href="mailto:hello@roofco.com" class="contact"><span class="contact__ic" data-sketch="dot"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg></span><span class="contact__txt">hello@roofco.com</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero grid-sec" data-edges="t">
+      <div class="hero__copy">
+        <h1 class="hero__title"><span class="ln">Roofing</span> <span class="ln">Done Right.</span></h1>
+        <svg class="hero__scribble" viewBox="0 0 220 24" aria-hidden="true"><path d="M3 14c22-6 46-9 70-8 18 1 30 4 48 3 26-1 54-8 94-6" /><path d="M10 19c40-5 90-7 150-5" /></svg>
+        <p class="hero__para">We deliver dependable roofing work with clear pricing, quality materials, and workmanship you can count on.</p>
+        <div class="hero__cta">
+          <a class="btn btn--dark" href="#contact"><span>GET A FREE ESTIMATE</span><svg class="btn__arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a class="btn btn--line" href="tel:+15551234567"><span>CALL US TODAY</span><svg class="btn__arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </div>
+        <p class="note note--hero" aria-hidden="true"><svg class="note__arrow" viewBox="0 0 120 70"><path d="M6 8c30 2 62 12 82 34 6 7 10 14 12 20" /><path d="M86 54l14 8 2-16" /></svg>free quote, zero pressure!</p>
+      </div>
+      <figure class="hero__art" data-boil><img src="/img/hero.webp" alt="Three roofers at work: one carries boards, one kneels hammering, one holds a jackhammer" /></figure>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="label-line"><span class="tiny-caps tiny-caps--lg">OUR SERVICES</span></div>
+      <ul class="svc-row">
+        <li class="svc cell" data-edges="r"><span class="svc__ic" data-sketch="dot"><img src="/img/ic-repair.webp" alt="" /></span><span class="svc__name">Roof Repair</span></li>
+        <li class="svc cell" data-edges="r"><span class="svc__ic" data-sketch="dot"><img src="/img/ic-replace.webp" alt="" /></span><span class="svc__name">Roof Replacement</span></li>
+        <li class="svc cell" data-edges="r"><span class="svc__ic" data-sketch="dot"><img src="/img/ic-install.webp" alt="" /></span><span class="svc__name">Roof Installment</span></li>
+        <li class="svc cell"><span class="svc__ic" data-sketch="dot"><img src="/img/ic-service.webp" alt="" /></span><span class="svc__name">Roof Maintenance</span></li>
+      </ul>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats grid-sec" id="about" data-edges="t b">
+      <figure class="stats__art cell" data-edges="r" data-boil><img src="/img/beam.webp" alt="Two roofers carrying a long beam together" /></figure>
+      <div class="stats__mid cell" data-edges="r">
+        <p class="big-num"><span data-count="20">20</span>+</p>
+        <p class="caps-md">YEARS OF<br />EXPERIENCE</p>
+        <svg class="circle-scrib" viewBox="0 0 400 220" aria-hidden="true"><path d="M210 18C120 10 30 40 22 104c-6 52 70 92 180 94 110 2 186-36 178-96C372 44 290 14 190 22c-40 3-70 12-92 24" /></svg>
+        <a class="btn btn--line btn--sm" href="#steps"><span>LEARN MORE</span><svg class="btn__arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="stats__right">
+        <p class="stats__fast cell" data-edges="b">Fast, professional help when your roof takes a hit.</p>
+        <div class="stats__roofs cell">
+          <p class="big-num"><span data-count="50">50</span>+</p>
+          <p class="caps-md">ROOFS<br />COMPLEMENTED</p>
+          <p class="note note--roofs" aria-hidden="true">&amp; counting…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEPS -->
+    <section class="steps" id="steps">
+      <div class="label-line label-line--top"><span class="tiny-caps tiny-caps--lg">STEP BY STEP</span></div>
+      <div class="steps__head">
+        <h2 class="h2" data-lines>Simple Steps<br />from Start to<br />Finish.</h2>
+        <div class="steps__side">
+          <p>We keep the process straightforward, transparent, and built around you.</p>
+          <a class="btn btn--line btn--sm" href="tel:+15551234567"><span>CALL US TODAY</span><svg class="btn__arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </div>
+        <p class="note note--steps" aria-hidden="true">easy as 1, 2, 3<svg viewBox="0 0 90 40"><path d="M4 30c20-18 44-24 76-18" /><path d="M70 4l12 8-10 10" /></svg></p>
+      </div>
+      <ol class="step-row">
+        <li class="step is-active" tabindex="0">
+          <span class="step__tape" aria-hidden="true"></span>
+          <span class="step__num">01</span>
+          <img class="step__art" src="/img/step1.webp" alt="" />
+          <div class="step__body"><h3>TELL US WHAT<br />YOU NEED</h3><p>Call us or request a free estimate online. Tell us what’s happening with your roof, and we’ll take it from there.</p></div>
+          <svg class="step__sk" aria-hidden="true"></svg>
+        </li>
+        <li class="step" tabindex="0">
+          <span class="step__tape" aria-hidden="true"></span>
+          <span class="step__num">02</span>
+          <img class="step__art" src="/img/step2.webp" alt="" />
+          <div class="step__body"><h3>WE FIND THE REAL<br />PROBLEM</h3><p>We inspect every layer, flashing and gutter, then walk you through what we found with photos and a clear quote.</p></div>
+          <svg class="step__sk" aria-hidden="true"></svg>
+        </li>
+        <li class="step" tabindex="0">
+          <span class="step__tape" aria-hidden="true"></span>
+          <span class="step__num">03</span>
+          <img class="step__art" src="/img/step3.webp" alt="" />
+          <div class="step__body"><h3>WE GET TO WORK</h3><p>Our crew shows up on time, keeps the site tidy, and doesn’t leave until the last shingle is checked.</p></div>
+          <svg class="step__sk" aria-hidden="true"></svg>
+        </li>
+      </ol>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="reviews grid-sec" data-edges="t b">
+      <figure class="reviews__art" data-boil><img src="/img/crowd.webp" alt="A cheerful crowd of happy customers" /></figure>
+      <div class="reviews__quote cell" data-edges="r">
+        <div class="stars" aria-label="Rated 4.5 out of 5"><svg viewBox="0 0 150 22" aria-hidden="true"></svg><span>4.5/ 5</span></div>
+        <div class="quotes">
+          <blockquote class="quote is-on"><p>“They Made The Whole Process Feel Easy. From The First Inspection To The Final Cleanup, Everything Was Handled Professionally.”</p><cite>Sarah Mitchell</cite></blockquote>
+          <blockquote class="quote"><p>“A Storm Took Half Our Shingles On Friday. They Had A Tarp Up By Saturday And A New Roof Within The Week.”</p><cite>Daniel Ortiz</cite></blockquote>
+          <blockquote class="quote"><p>“Clear Quote, No Surprises, And The Crew Left The Yard Cleaner Than They Found It. We’d Hire Them Again.”</p><cite>Priya Shah</cite></blockquote>
+        </div>
+        <div class="arrows">
+          <button class="arrow" data-dir="-1" aria-label="Previous review"><svg viewBox="0 0 30 16"><path d="M28 8H3M9 2L2.5 8 9 14"/></svg></button>
+          <button class="arrow" data-dir="1" aria-label="Next review"><svg viewBox="0 0 30 16"><path d="M2 8h25M21 2l6.5 6L21 14"/></svg></button>
+        </div>
+      </div>
+      <h2 class="reviews__title h2" data-lines>What<br />People<br />Are<br />Saying.</h2>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta grid-sec" id="contact" data-edges="b">
+      <div class="cta__copy cell" data-edges="r">
+        <h2 class="h2" data-lines>A Better<br />Roof<br />Shouldn't<br />Have to<br />Wait.</h2>
+        <a class="btn btn--dark btn--sm cta__btn" href="mailto:hello@roofco.com"><span>GET A FREE ESTIMATE</span><svg class="btn__arr" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <p class="note note--cta" aria-hidden="true">we’ll be there!<svg viewBox="0 0 80 50"><path d="M6 6c4 20 20 34 56 36" /><path d="M52 30l12 12-14 6" /></svg></p>
+      </div>
+      <figure class="cta__art" data-boil><img src="/img/cta.webp" alt="Two roofers: one carries a steel beam, one works the ground next to a wheelbarrow and cone" /></figure>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <svg class="foot__tear" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path /></svg>
+    <div class="foot__brand">
+      <div class="foot__logo cell" data-edges="b" data-dark><img src="/img/logo-white.webp" alt="Roof &amp; Co." /><p class="tiny-caps">ROOF &amp; CO</p></div>
+      <ul class="foot__contact">
+        <li><a href="tel:+15551234567" class="contact contact--inv"><span class="contact__ic" data-sketch="dot-inv"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span class="contact__txt">(555) 123-4567</span></a></li>
+        <li><a href="mailto:hello@roofco.com" class="contact contact--inv"><span class="contact__ic" data-sketch="dot-inv"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg></span><span class="contact__txt">hello@roofco.com</span></a></li>
+      </ul>
+    </div>
+    <nav class="foot__nav cell" data-edges="l r" data-dark>
+      <a href="#top">Home</a><a href="#services">Service</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <figure class="foot__art" data-boil><img src="/img/footer.webp" alt="A roofer walking with a plank and toolbox" /></figure>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
