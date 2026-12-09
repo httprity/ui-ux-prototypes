@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="preboot">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Collection — ORÉNE</title>
+  <meta name="description" content="Refined watches designed with quiet confidence and enduring elegance.">
+  <style>.preboot body{visibility:hidden}</style>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="collection">
+<main class="wrap">
+  <header class="page-head">
+    <span class="eyebrow" data-reveal="16">All timepieces</span>
+    <h1 data-split="chars" data-split-now data-delay="0.1">The collection</h1>
+    <p data-split="lines" data-split-now data-delay="0.35">Refined watches designed with quiet confidence and enduring elegance.</p>
+    <p class="count" data-reveal="10">Showing <span data-count-label>9</span> timepieces</p>
+  </header>
+
+  <div class="filters" data-filters data-reveal="16">
+    <div class="filters__group">
+      <div class="dd" data-dd="collection"><button class="dd__btn">Collection: <b>All</b><span data-icon="chevron"></span></button><div class="dd__list"></div></div>
+      <div class="dd" data-dd="size"><button class="dd__btn">Case Size: <b>All</b><span data-icon="chevron"></span></button><div class="dd__list"></div></div>
+      <div class="dd" data-dd="movement"><button class="dd__btn">Movement: <b>All</b><span data-icon="chevron"></span></button><div class="dd__list"></div></div>
+      <div class="dd" data-dd="strap"><button class="dd__btn">Strap Type: <b>All</b><span data-icon="chevron"></span></button><div class="dd__list"></div></div>
+    </div>
+    <div class="dd dd--right" data-dd="sort"><button class="dd__btn">Sort by: <b>Featured</b><span data-icon="chevron"></span></button><div class="dd__list"></div></div>
+  </div>
+  <div class="chips" data-chips></div>
+
+  <div class="grid-3" data-grid="collection" data-stagger></div>
+
+  <nav class="pager" data-pager aria-label="Pagination"></nav>
+</main>
+<div style="height:120px"></div>
+<div data-footer></div>
+</body>
+</html>
