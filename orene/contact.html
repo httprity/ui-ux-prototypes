@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" class="preboot">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get in touch — ORÉNE</title>
+  <meta name="description" content="Contact ORÉNE and visit our ateliers in Paris, London and Tokyo.">
+  <style>.preboot body{visibility:hidden}</style>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body data-page="contact" data-header="links">
+<main class="contact">
+  <div class="wrap">
+    <header class="contact__head">
+      <span class="eyebrow" style="text-transform:none;font-size:15px" data-reveal="16">Connect With Us</span>
+      <h1 data-split="chars" data-split-now data-delay="0.1">Get in touch</h1>
+    </header>
+    <div class="contact__grid">
+      <div>
+        <div class="c-block">
+          <h2 data-split="chars">General inquiries</h2>
+          <div data-stagger>
+            <p class="c-line"><span>Email</span><a class="u-link" href="mailto:contact@orene.com">contact@orene.com</a></p>
+            <p class="c-line"><span>Phone</span><a class="u-link" href="tel:+33142650000">+33 1 42 65 00 00</a></p>
+          </div>
+        </div>
+        <h2 data-split="chars">Our ateliers</h2>
+        <div data-stagger>
+          <div class="atelier"><h3>Paris flagship</h3><p>23 Rue du Faubourg Saint-Honoré, Paris 75008, France</p><em>Mon–Sat 10:00–19:00</em></div>
+          <div class="atelier"><h3>London boutique</h3><p>47 New Bond Street, Mayfair, London W1S 2RG, UK</p><em>Mon–Sat 10:00–19:00</em></div>
+          <div class="atelier"><h3>Tokyo atelier</h3><p>4-12-10 Ginza, Chuo-ku, Tokyo 104-0061, Japan</p><em>Mon–Sat 10:00–19:00</em></div>
+        </div>
+      </div>
+      <div>
+        <h2 data-split="chars">Send a message</h2>
+        <form class="c-form" data-contact novalidate>
+          <div class="ufield" data-reveal="20"><label for="c-name">Full Name</label><input id="c-name" name="name" placeholder="E.g., Alexander Mercer" autocomplete="name" required></div>
+          <div class="ufield" data-reveal="20"><label for="c-email">Email Address</label><input id="c-email" name="email" type="email" placeholder="alexander@example.com" autocomplete="email" required></div>
+          <div class="ufield" data-reveal="20"><label for="c-subject">Subject</label><input id="c-subject" name="subject" placeholder="Inquiry regarding collection piece"></div>
+          <div class="ufield" data-reveal="20"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="4" placeholder="Write your message here..." required></textarea></div>
+          <button class="btn btn--black" type="submit" data-reveal="20" data-magnetic="0.2"><span class="btn__label">Send message</span></button>
+        </form>
+        <div class="c-done" data-contact-done aria-live="polite">
+          <span class="eyebrow">Message received</span>
+          <h2 style="margin:16px 0 18px">Thank you, <span data-contact-name></span>.</h2>
+          <p class="lead">A member of our client team will reply within one business day.</p>
+          <button class="btn btn--sm" style="margin-top:30px" data-contact-again><span class="btn__label">Send another</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<div data-footer></div>
+</body>
+</html>
